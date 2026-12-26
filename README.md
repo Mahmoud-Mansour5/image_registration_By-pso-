@@ -1,5 +1,7 @@
 # Image Registration using Particle Swarm Optimization (PSO)
 
+![PSO image registration](preview-pso.png)
+
 ## Description
 This project implements an advanced medical image registration system that utilizes Particle Swarm Optimization (PSO) algorithm to align and match medical images. The system features a user-friendly graphical interface, real-time visualization, and comprehensive quality metrics. It's designed to handle various medical image formats and provide detailed analysis reports.
 
